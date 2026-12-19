@@ -1,7 +1,7 @@
 Summary:	Easy to use gui for ffmpeg
 Name:		sinthgunt
 Version:	2.0.3
-Release:	2
+Release:	3
 Source0:	http://sinthgunt.googlecode.com/files/%{name}-%{version}.tar.gz
 Url:		https://code.google.com/p/sinthgunt/
 License:	GPLv3
